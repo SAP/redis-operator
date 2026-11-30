@@ -11,8 +11,8 @@ require (
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.94.2
 	github.com/redis/go-redis/v9 v9.23.0
-	github.com/sap/admission-webhook-runtime v0.1.118
-	github.com/sap/component-operator-runtime v0.3.178
+	github.com/sap/admission-webhook-runtime v0.1.119
+	github.com/sap/component-operator-runtime v0.3.179
 	github.com/sap/go-generics v0.2.81
 	golang.org/x/mod v0.42.0
 	k8s.io/api v0.37.3
