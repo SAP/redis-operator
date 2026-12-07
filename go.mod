@@ -6,14 +6,14 @@ require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/google/uuid v1.6.0
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.94.2
 	github.com/redis/go-redis/v9 v9.23.0
-	github.com/sap/admission-webhook-runtime v0.1.119
-	github.com/sap/component-operator-runtime v0.3.179
-	github.com/sap/go-generics v0.2.81
+	github.com/sap/admission-webhook-runtime v0.1.120
+	github.com/sap/component-operator-runtime v0.3.180
+	github.com/sap/go-generics v0.2.82
 	golang.org/x/mod v0.42.0
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
