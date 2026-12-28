@@ -6,14 +6,14 @@ require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/google/uuid v1.6.0
-	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/ginkgo/v2 v2.41.0
 	github.com/onsi/gomega v1.47.6
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.94.2
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/sap/admission-webhook-runtime v0.1.122
 	github.com/sap/component-operator-runtime v0.3.182
-	github.com/sap/go-generics v0.2.84
+	github.com/sap/go-generics v0.2.86
 	golang.org/x/mod v0.44.0
 	k8s.io/api v0.37.4
 	k8s.io/apiextensions-apiserver v0.37.4
@@ -63,7 +63,7 @@ require (
 	github.com/gobwas/glob v1.1.0 // indirect
 	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 // indirect
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
 	github.com/huandu/xstrings v1.5.0 // indirect
 	github.com/iancoleman/strcase v0.3.0 // indirect
